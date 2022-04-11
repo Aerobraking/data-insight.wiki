@@ -1,11 +1,17 @@
-Welcome to the data-insight wiki!
+Welcome to the Data Insight.
+
+First and foremost you will find documentation here about how to use this app and how to extent its functionality
 
 
 
-# Extend the App:
+# Extend the Apps Functionality:
+
+The App consists out its **core** Code, which provides Abstract Classes and Interfaces to create Content for the app. 
+In the moment this is consisting of the three following parts:
 
 ## New Workspace Entry:
 
+## New Overview Data Type:
 
 ## New Feature:
 
